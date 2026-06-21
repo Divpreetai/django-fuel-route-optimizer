@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and Cache
+db.sqlite3
+db.sqlite3-journal
+django_cache/
+
+# Environments and Secrets
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
